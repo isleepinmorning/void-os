@@ -126,4 +126,5 @@ Edit `config.py` → PARTICLE SYSTEM section.
 
 *"VOID SEES EVERYTHING."*
 
-— AXIOM AI CORE, v0.1-ALPHA
+— isleepinmorning
+
